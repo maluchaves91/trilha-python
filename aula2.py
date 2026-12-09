@@ -88,6 +88,8 @@ print(type(idade_nicolas))
 idade_int = int(idade_nicolas)
 print(type(idade_int))
 
-nome_convertido = float(primeiro_nome_pessoa)
+# nome_convertido = float(primeiro_nome_pessoa)
+# ValueError: could not convert string to float: 'Nicolas'
+
 
 
